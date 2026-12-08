@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Local test harness: cloned game, scratch prefix, runner logs, build output,
+# downloaded toolchain. Nothing here belongs in the repository.
+/work/
+/_refs/
+
+# Third-party fix sources are fetched, not committed (GPL; see scripts/)
+*.def
+
+# Python bytecode from scripts/discover.py
+__pycache__/
+*.pyc
+
+# Test / run artifacts
+*.log
+.gamehub-uefix.json
